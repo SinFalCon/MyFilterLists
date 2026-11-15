@@ -765,3 +765,5 @@ www.prothomalo.com##.-KtbL
 ! Nov 13, 2026 https://www.reddit.com
 www.reddit.com##configured-xpromo-banner
 
+! Nov 16, 2026 https://www.cricinfo.com
+www.cricinfo.com##.ds-translate-y-0.ds-bg-ui-fill-standout.ds-bottom-14.ds-duration-300.ds-transition-transform.ds-shadow-up.ds-z-\[860\].ds-w-full.ds-left-0.ds-bottom-0.ds-right-0.ds-items-stretch.ds-flex.ds-fixed
