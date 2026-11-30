@@ -402,6 +402,7 @@ www.reddit.com##shreddit-comment[author="WithoutReason1729"]
 www.reddit.com##shreddit-comment[author="Fauxmoi-ModTeam"]
 www.reddit.com##shreddit-comment[author="beamazed-modapp"]
 www.reddit.com##shreddit-comment[author="BeAmazed-ModBot"]
+www.reddit.com##shreddit-comment[author="repost-remove"]
 
 reddit.com##body:style(font-weight:500 !important)
 
