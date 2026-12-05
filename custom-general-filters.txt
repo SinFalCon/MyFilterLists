@@ -1,6 +1,6 @@
 ! Title: SinFalCon's Custom General Filters 
-! Version: 2.0.1
-! Updated: November 13, 2026
+! Version: 2.0.2
+! Updated: December 5, 2026
 ! Expires: 1 day
 ! Homepage: https://github.com/SinFalCon/MyFilterLists
 
