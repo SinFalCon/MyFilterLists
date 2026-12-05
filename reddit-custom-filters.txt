@@ -1,1 +1,5 @@
-
+! Title: SinFalCon's Reddit Custom Filters 
+! Version: 1.0.0
+! Updated: December 5, 2026
+! Expires: 1 day
+! Homepage: https://github.com/SinFalCon/MyFilterLists
