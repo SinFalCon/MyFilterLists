@@ -3,3 +3,20 @@
 ! Updated: December 5, 2026
 ! Expires: 1 day
 ! Homepage: https://github.com/SinFalCon/MyFilterLists
+
+sh.reddit.com,www.reddit.com##shreddit-post:has-text(/\bMusk\b|\bElon\b|Elon Musk|\bDOGE\b|\bTrump\b|Donald Trump|\bMAGA\b|\bGOP\b|\bVance\b|JD Vance|\bRepublicans?\b|\bTesla\b|Fox News|\bCybertruck\b|\bKanye\b|Ethan Klein|\bIsrael\b|\bBolsonaro\b|\bIsraeli\b|\bICE\b|\bKirk\b|\bIsraelis\b|Charlie Kirk|Karoline Leavitt|Tulsi Gabbard|Andrew Tate|Tristan Tate|Russell Brand|Mike Johnson|Kristi Noem|Mike Lee|Alex Jones|Ben Shapiro|Laura Loomer|Pam Bondi|Stephen Miller|\bFarage\b|Nigel Farage|Kash Patel|Sophie Cunningham|Nicki Minaj|Bill Maher|Nancy Mace|\bNetanyahu\b|Melania Trump|\bMelania\b|\bIDF\b|\bHegseth\b|\bRFK\b|\bMTG\b|\bTPUSA\b|Turning Point USA|Lindsey Graham|Vivek Ramaswamy|Lamine Yamal|\bYamal\b|Amy Schumer|\bAIPAC\b|Kid Rock|Ted Cruz/i):not(.nd\:pb-2xl)
+
+www.reddit.com##shreddit-comment[author="AutoModerator"]
+www.reddit.com##shreddit-comment[author="pccmodbot"]
+www.reddit.com##shreddit-comment[author="qualityvote2"]
+www.reddit.com##shreddit-comment[author="rfauxmoi"]
+www.reddit.com##shreddit-comment[author="flairassistant"]
+www.reddit.com##shreddit-comment[author="PCMRBot"]
+www.reddit.com##shreddit-comment[author="trendingtattler"]
+www.reddit.com##shreddit-comment[author="Dad_B0T"]
+www.reddit.com##shreddit-comment[author="post-explainer"]
+www.reddit.com##shreddit-comment[author="WithoutReason1729"]
+www.reddit.com##shreddit-comment[author="Fauxmoi-ModTeam"]
+www.reddit.com##shreddit-comment[author="beamazed-modapp"]
+www.reddit.com##shreddit-comment[author="BeAmazed-ModBot"]
+www.reddit.com##shreddit-comment[author="repost-remove"]
