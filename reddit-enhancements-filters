@@ -1,6 +1,109 @@
 ! Title: SinFalCon's Reddit Enhancements Filters 
-! Version: 1.0.1
+! Version: 1.0.0
 ! Updated: December 23, 2026
 ! Expires: 1 day
 ! Homepage: https://github.com/SinFalCon/MyFilterLists
 
+reddit.com##body:style(font-weight:500 !important)
+
+reddit.com##strong:style(font-weight:800 !important)
+
+reddit.com##[post-type="video"] [slot="recommendation-overlay"]
+
+www.reddit.com##.author-name-meta .truncate:style(color: #999 !important)
+
+www.reddit.com##shreddit-post-text-body > .text-neutral-content:style(color: #F2F2F2 !important)
+
+www.reddit.com##[id*="-comment-rtjson-content"]:style(color: #F2F2F2 !important)
+
+www.reddit.com##subreddit-header-card
+
+www.reddit.com##.media-element, .media-container, img:style(background-color: #000 !important)
+
+www.reddit.com###answers-nav-button > .justify-center.items-center.flex > .flex > svg
+
+www.reddit.com##.\@container
+
+www.reddit.com###pdp-right-rail-topics > div > .flex-col.flex
+
+www.reddit.com###right-sidebar-contents > .text-neutral-content-weak.px-md
+
+reddit.com##:matches-path(/media) img:others()
+
+reddit.com##:matches-path(/media) :root:style(background-color: black !important;)
+
+preview.redd.it##.theme-beta.fixed
+
+i.redd.it##.theme-beta.fixed
+
+i.redd.it##zoomable-img:style(top: 0 !important; padding: 0 !important; height: unset !important;)
+
+i.redd.it##post-bottom-bar
+
+preview.redd.it##zoomable-img:style(top: 0 !important; padding: 0 !important; height: unset !important;)
+
+preview.redd.it##post-bottom-bar
+
+reddit.com##zoomable-img:style(top: 0 !important; padding: 0 !important; height: unset !important;)
+
+reddit.com##post-bottom-bar
+
+preview.redd.it##.border-neutral-border-weak.border-solid
+
+www.reddit.com##.pointer-events-auto.l\:px-lg.px-md.bg-neutral-background.v2
+
+preview.reddit.com##.border-neutral-border-weak.border-solid.border-r-0.border-l-0.border-t-0.border-b-sm.pointer-events-auto.m\:px-lg.px-md.bg-neutral-background.v2
+
+www.reddit.com##.relative.justify-end.flex-1.items-center.flex > .block.nd\:visible
+
+www.reddit.com##.inline-flex.button.justify-center.items-center.icon.button-plain.px-\[var\(--rem8\)\].button-medium.min-w-\[40px\]
+
+reddit.com###reddit-trending-searches-partial-container
+
+www.reddit.com###empty-comments-banner
+
+www.reddit.com###low-comments-banner
+
+www.reddit.com##.search-hero-small
+
+! Feb 27, 2026 https://www.reddit.com
+www.reddit.com##.my-2xs.py-2xs.px-md.flex-col.flex.nd\:visible
+
+! Mar 2, 2026 https://www.reddit.com
+www.reddit.com##.bg-neutral-background.border-transparent.border-solid.border-t.-mt-\[1px\].pb-2xs.px-md.relative.prominent-search > .relative
+
+www.reddit.com##.nd\:visible > faceplate-expandable-section-helper > .rounded-none.border-none.bg-transparent.m-0.p-0
+
+! Mar 17, 2026 https://www.reddit.com
+www.reddit.com##.border-neutral-border-weak.border-y-sm.border-x-0.border-solid.mt-xs.flex-col.flex
+
+www.reddit.com##.mb-0.pt-md.mt-md.border-x-0.border-neutral-border-weak.border-solid.border-b-0.border-t-sm.flex-col.flex
+
+www.reddit.com###configured-xpromo-blocking_xpromo_nsfw_blocking
+
+! Apr 21, 2026 https://www.reddit.com
+www.reddit.com##reddit-recent-pages
+
+www.reddit.com##.bg-neutral-background.border-transparent.border-solid.border-t-sm.-mt-px.pb-2xs.px-md.relative.prominent-search
+
+www.reddit.com##.py-sm.bg-shreddit-content-background.bottom-0.fixed.bg-neutral-background.max-w-\[756px\]
+
+www.reddit.com###feed-post-credit-bar-t3_1ucxgvk > .shrink-0.overflow-hidden.relative > .\32 xs.gap.items-center.flex > rpl-dialog-trigger > .ms-xs.w-\[1\.25rem\].h-\[1\.25rem\].cursor-pointer.hover\:bg-neutral-background-hover.bg-transparent.rounded-1.border-none.m-0.p-0.justify-center.items-center.flex
+
+www.reddit.com###feed-post-credit-bar-t3_1udsovb > .shrink-0.overflow-hidden.relative > .\32 xs.gap.items-center.flex > rpl-dialog-trigger
+
+||emoji.redditmedia.com/i7wzsqk6cjuf1_t5_5rj68d/popculturechat$image
+
+www.reddit.com###feed-post-credit-bar-t3_1ufmxhx > .shrink-0.overflow-hidden.relative > .\32 xs.gap.items-center.flex > rpl-dialog-trigger > .ms-xs.w-\[1\.25rem\].h-\[1\.25rem\].cursor-pointer.hover\:bg-neutral-background-hover.bg-transparent.rounded-1.border-none.m-0.p-0.justify-center.items-center.flex
+
+www.reddit.com###feed-post-credit-bar-t3_1uldg3w > .shrink-0.overflow-hidden.relative > .\32 xs.gap.items-center.flex > rpl-dialog-trigger > .ms-xs.w-\[1\.25rem\].h-\[1\.25rem\].cursor-pointer.hover\:bg-neutral-background-hover.bg-transparent.rounded-1.border-none.m-0.p-0.justify-center.items-center.flex
+
+www.reddit.com###feed-post-credit-bar-t3_1ul302q > .shrink-0.overflow-hidden.relative > .\32 xs.gap.items-center.flex > rpl-dialog-trigger > .ms-xs.w-\[1\.25rem\].h-\[1\.25rem\].cursor-pointer.hover\:bg-neutral-background-hover.bg-transparent.rounded-1.border-none.m-0.p-0.justify-center.items-center.flex
+
+www.reddit.com##.ms-xs.w-\[1\.25rem\].h-\[1\.25rem\].cursor-pointer.hover\:bg-neutral-background-hover.bg-transparent.rounded-1.border-none.m-0.p-0.justify-center.items-center.flex
+
+www.reddit.com##.py-xs.bg-shreddit-content-background.bottom-0.fixed.bg-neutral-background.max-w-\[756px\]
+
+www.reddit.com###mosaic-pdp-feed
+
+www.reddit.com##configured-xpromo-banner
