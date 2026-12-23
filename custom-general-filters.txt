@@ -442,10 +442,6 @@ www.reddit.com##.inline-flex.button.justify-center.items-center.icon.button-plai
 
 reddit.com###reddit-trending-searches-partial-container
 
-www.reddit.com###empty-comments-banner
-
-www.reddit.com###low-comments-banner
-
 ! Sep 20, 2025 https://www.dhakatribune.com
 
 www.dhakatribune.com##.firebase-in-bell__icon
