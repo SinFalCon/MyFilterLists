@@ -387,61 +387,6 @@ www.wsj.com##.css-1i8hxya-MarketDataStripWrapper.e1anx7cs3
 www.wsj.com##.css-fs8vb5
 www.wsj.com##.ev6fn600.css-14zqvv1-LoginButtonsWrapper-LoginButtonsWrapper-LoginButtonsWrapper
 
-reddit.com##body:style(font-weight:500 !important)
-
-reddit.com##strong:style(font-weight:800 !important)
-
-reddit.com##[post-type="video"] [slot="recommendation-overlay"]
-
-www.reddit.com##.author-name-meta .truncate:style(color: #999 !important)
-
-www.reddit.com##shreddit-post-text-body > .text-neutral-content:style(color: #F2F2F2 !important)
-
-www.reddit.com##[id*="-comment-rtjson-content"]:style(color: #F2F2F2 !important)
-
-www.reddit.com##subreddit-header-card
-
-www.reddit.com##.media-element, .media-container, img:style(background-color: #000 !important)
-
-www.reddit.com###answers-nav-button > .justify-center.items-center.flex > .flex > svg
-
-www.reddit.com##.\@container
-
-www.reddit.com###pdp-right-rail-topics > div > .flex-col.flex
-www.reddit.com###right-sidebar-contents > .text-neutral-content-weak.px-md
-
-reddit.com##:matches-path(/media) img:others()
-
-reddit.com##:matches-path(/media) :root:style(background-color: black !important;)
-
-preview.redd.it##.theme-beta.fixed
-
-i.redd.it##.theme-beta.fixed
-
-i.redd.it##zoomable-img:style(top: 0 !important; padding: 0 !important; height: unset !important;)
-
-i.redd.it##post-bottom-bar
-
-preview.redd.it##zoomable-img:style(top: 0 !important; padding: 0 !important; height: unset !important;)
-
-preview.redd.it##post-bottom-bar
-
-reddit.com##zoomable-img:style(top: 0 !important; padding: 0 !important; height: unset !important;)
-
-reddit.com##post-bottom-bar
-
-preview.redd.it##.border-neutral-border-weak.border-solid
-
-www.reddit.com##.pointer-events-auto.l\:px-lg.px-md.bg-neutral-background.v2
-
-preview.reddit.com##.border-neutral-border-weak.border-solid.border-r-0.border-l-0.border-t-0.border-b-sm.pointer-events-auto.m\:px-lg.px-md.bg-neutral-background.v2
-
-www.reddit.com##.relative.justify-end.flex-1.items-center.flex > .block.nd\:visible
-
-www.reddit.com##.inline-flex.button.justify-center.items-center.icon.button-plain.px-\[var\(--rem8\)\].button-medium.min-w-\[40px\]
-
-reddit.com###reddit-trending-searches-partial-container
-
 ! Sep 20, 2025 https://www.dhakatribune.com
 
 www.dhakatribune.com##.firebase-in-bell__icon
@@ -509,25 +454,10 @@ time.com##.z-\[10001\].lg\:right-20.rounded-lg.w-full.right-2.fixed
 ! Feb 18, 2026 https://www.fotmob.com
 www.fotmob.com##.e9as4cy0.css-1hmvktq-SuperliveCSS
 
-! Feb 19, 2026 https://www.reddit.com
-www.reddit.com##.search-hero-small
-
-! Feb 27, 2026 https://www.reddit.com
-www.reddit.com##.my-2xs.py-2xs.px-md.flex-col.flex.nd\:visible
-
-! Mar 2, 2026 https://www.reddit.com
-www.reddit.com##.bg-neutral-background.border-transparent.border-solid.border-t.-mt-\[1px\].pb-2xs.px-md.relative.prominent-search > .relative
-
 ! Mar 13, 2026 https://crex.com
 crex.com##.banner-wrap
 ||crex.com/assets/img/backfill-banner.png$image
 crex.com##.backfill
-
-! Mar 14, 2026 https://www.reddit.com
-www.reddit.com##.nd\:visible > faceplate-expandable-section-helper > .rounded-none.border-none.bg-transparent.m-0.p-0
-
-! Mar 17, 2026 https://www.reddit.com
-www.reddit.com##.border-neutral-border-weak.border-y-sm.border-x-0.border-solid.mt-xs.flex-col.flex
 
 ! Mar 19, 2026 https://dorabash.in
 dorabash.in##.mysticky-welcomebar-fixed-wrap
@@ -548,17 +478,8 @@ www.nytimes.com##.interactive-body.css-17ih8de
 www.fotmob.com##div.e1m5w55z1.css-1394cz5-CardCSS:nth-of-type(4)
 www.fotmob.com##.eaj2ihl0.css-1hmvktq-SuperliveCSS
 
-! Apr 13, 2026 https://www.reddit.com
-www.reddit.com##.mb-0.pt-md.mt-md.border-x-0.border-neutral-border-weak.border-solid.border-b-0.border-t-sm.flex-col.flex
-
 ! Apr 14, 2026 https://www.wsj.com
 www.wsj.com##.css-gg2vyo-MarketDataStripWrapper.e1anx7cs3
-
-! Apr 16, 2026 https://www.reddit.com
-www.reddit.com###configured-xpromo-blocking_xpromo_nsfw_blocking
-
-! Apr 21, 2026 https://www.reddit.com
-www.reddit.com##reddit-recent-pages
 
 ! Apr 23, 2026 https://www.theguardian.com
 www.theguardian.com##.dcr-1tnbsjt
@@ -606,18 +527,12 @@ m.youtube.com##ytm-shorts-lockup-view-model:upward(grid-shelf-view-model)
 ! Jun 5, 2026 https://m.youtube.com
 m.youtube.com##.rich-grid-sticky-header.rich-grid-renderer-header
 
-! Jun 9, 2026 https://www.reddit.com
-www.reddit.com##.bg-neutral-background.border-transparent.border-solid.border-t-sm.-mt-px.pb-2xs.px-md.relative.prominent-search
-
 ! Jun 9, 2026 https://crex.com
 crex.com###topDiv > div:nth-of-type(3) > div:nth-of-type(2) > div
 crex.com###topDiv > div:nth-of-type(1) > div:nth-of-type(2) > div
 crex.com###topDiv > div:nth-of-type(2) > div:nth-of-type(2)
 crex.com###topDiv > div:nth-of-type(4) > div:nth-of-type(2)
 crex.com##div:nth-of-type(13) > div:nth-of-type(2)
-
-! Jun 18, 2026 https://www.reddit.com
-www.reddit.com##.py-sm.bg-shreddit-content-background.bottom-0.fixed.bg-neutral-background.max-w-\[756px\]
 
 ! Remove World Cup 2026 Banners
 
@@ -636,9 +551,6 @@ www.ittefaq.com.bd###wrapper_907
 ! Jul 21, 2026 https://www.banglatribune.com
 www.banglatribune.com###wrapper_11566
 
-! Jun 23, 2026 https://www.reddit.com
-www.reddit.com###feed-post-credit-bar-t3_1ucxgvk > .shrink-0.overflow-hidden.relative > .\32 xs.gap.items-center.flex > rpl-dialog-trigger > .ms-xs.w-\[1\.25rem\].h-\[1\.25rem\].cursor-pointer.hover\:bg-neutral-background-hover.bg-transparent.rounded-1.border-none.m-0.p-0.justify-center.items-center.flex
-
 ! Jun 23, 2026 https://www.fotmob.com
 www.fotmob.com##.eaj666s0.css-xfnya-PollWithOddsCSS
 
@@ -650,15 +562,8 @@ www.nytimes.com##.e9696a98.bfed6852.a2a89c28
 www.theguardian.com###bannerandheader section.dcr-1xdhyk6 > .dcr-1un8ko5
 www.theguardian.com##.dcr-j63hn9
 
-! Jun 24, 2026 https://www.reddit.com
-www.reddit.com###feed-post-credit-bar-t3_1udsovb > .shrink-0.overflow-hidden.relative > .\32 xs.gap.items-center.flex > rpl-dialog-trigger
-
 ! Jun 25, 2026 https://www.prothomalo.com
 www.prothomalo.com##.RlecB
-
-! Jun 26, 2026 https://www.reddit.com
-||emoji.redditmedia.com/i7wzsqk6cjuf1_t5_5rj68d/popculturechat$image
-www.reddit.com###feed-post-credit-bar-t3_1ufmxhx > .shrink-0.overflow-hidden.relative > .\32 xs.gap.items-center.flex > rpl-dialog-trigger > .ms-xs.w-\[1\.25rem\].h-\[1\.25rem\].cursor-pointer.hover\:bg-neutral-background-hover.bg-transparent.rounded-1.border-none.m-0.p-0.justify-center.items-center.flex
 
 ! Jun 26, 2026 https://www.facebook.com
 www.facebook.com##.no-hscroller.hscroller.m
@@ -666,11 +571,6 @@ m.facebook.com##.no-hscroller.hscroller.m
 
 ! Jul 1, 2026 https://crex.com
 crex.com###seriesSec5 > div
-
-! Jul 2, 2026 https://www.reddit.com
-www.reddit.com###feed-post-credit-bar-t3_1uldg3w > .shrink-0.overflow-hidden.relative > .\32 xs.gap.items-center.flex > rpl-dialog-trigger > .ms-xs.w-\[1\.25rem\].h-\[1\.25rem\].cursor-pointer.hover\:bg-neutral-background-hover.bg-transparent.rounded-1.border-none.m-0.p-0.justify-center.items-center.flex
-www.reddit.com###feed-post-credit-bar-t3_1ul302q > .shrink-0.overflow-hidden.relative > .\32 xs.gap.items-center.flex > rpl-dialog-trigger > .ms-xs.w-\[1\.25rem\].h-\[1\.25rem\].cursor-pointer.hover\:bg-neutral-background-hover.bg-transparent.rounded-1.border-none.m-0.p-0.justify-center.items-center.flex
-www.reddit.com##.ms-xs.w-\[1\.25rem\].h-\[1\.25rem\].cursor-pointer.hover\:bg-neutral-background-hover.bg-transparent.rounded-1.border-none.m-0.p-0.justify-center.items-center.flex
 
 ! Jul 10, 2026 https://www.thedailystar.net
 www.thedailystar.net##.justify-center.flex.hide-for-print.mb-10
@@ -737,9 +637,6 @@ www.banglatribune.com##.additional_info_container_inner > .mb10
 
 ! Nov 8, 2026 https://www.prothomalo.com
 www.prothomalo.com##.-KtbL
-
-! Nov 13, 2026 https://www.reddit.com
-www.reddit.com##configured-xpromo-banner
 
 ! Nov 16, 2026 https://www.cricinfo.com
 www.cricinfo.com##.ds-translate-y-0.ds-bg-ui-fill-standout.ds-bottom-14.ds-duration-300.ds-transition-transform.ds-shadow-up.ds-z-\[860\].ds-w-full.ds-left-0.ds-bottom-0.ds-right-0.ds-items-stretch.ds-flex.ds-fixed
